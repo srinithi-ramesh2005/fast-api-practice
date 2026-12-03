@@ -1,5 +1,5 @@
 
-# Telusko Trac - Product Inventory Management
+# sriiee Trac - Product Inventory Management
 
 A comprehensive product inventory management system built with FastAPI backend and React frontend, providing seamless tracking and management of product inventory.
 
@@ -12,7 +12,7 @@ A comprehensive product inventory management system built with FastAPI backend a
 
 ## Setup
 
-1. **Create and activate virtual environment:**
+1. **Create nd activate virtual environment:**
    ```bash
    python -m venv myenv
    myenv\Scripts\activate.ps1  # Windows PowerShell
